@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Авто-Мод Сайтов",
+  "name": "librus-creator",
   "version": "1.0",
-  "description": "Автоматически меняет цвет заголовков на сайтах",
+  "description": "",
   "content_scripts": [
     {
       "matches": ["https://synergia.librus.pl/uczen/index"],
